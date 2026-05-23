@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Chiara Basile">
+        <meta name="description" content="tris">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet"  type="text/css" href="css/game.css">
+        <link rel="stylesheet"  type="text/css" href="css/style.css">
+        <script src="js/game.js"></script>
+        <title>Tris</title>
+    </head>
+
+    <body>
+    <div class="header">
+        <div class="navbar">
+        <a href="index.html" >Home</a><br>
+        <a href="game.html" class="active">Gioca a tris</a><br>
+        <a href="history.html">Storia del gioco</a><br>
+        <a href="quiz.html">Quiz interattivo</a><br>
+        </div>
+        <h1>Tris</h1>
+        <h2>Divertiti giocando a tris</h2>
+        <img src="img/tris.jpg" alt="Banner Tris" class="banner">
+    </div>
+    <main>
+    <div class="container">
+            <h3>Partita di Tris</h3>
+            <div class="square">
+                <div class="row">
+                    <button id="cell-0-0" class="cell" onclick="setSymbol(0, 0)"></button>
+                    <button id="cell-0-1" class="cell" onclick="setSymbol(0, 1)"></button>
+                    <button id="cell-0-2" class="cell" onclick="setSymbol(0, 2)"></button>
+                </div>
+                <div class="row">
+                    <button id="cell-1-0" class="cell" onclick="setSymbol(1, 0)"></button>
+                    <button id="cell-1-1" class="cell" onclick="setSymbol(1, 1)"></button>
+                    <button id="cell-1-2" class="cell" onclick="setSymbol(1, 2)"></button>
+                </div>
+                <div class="row">
+                    <button id="cell-2-0" class="cell" onclick="setSymbol(2, 0)"></button>
+                    <button id="cell-2-1" class="cell" onclick="setSymbol(2, 1)"></button>
+                    <button id="cell-2-2" class="cell" onclick="setSymbol(2, 2)"></button>
+                </div>
+            </div>
+        </div>
+        </main>
+
+    <div id="footer">
+        <p>Realizzato da Chiara Basile - <a href="mailto:chiara.basile@salesiani.novara.it">chiara.basile@salesiani.novara.it</a></p>
+    </div>
+    </body>
+</html>

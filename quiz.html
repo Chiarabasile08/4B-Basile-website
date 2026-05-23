@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Chiara Basile">
+        <meta name="description" content="quiz">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet"  type="text/css" href="css/quiz.css">
+        <link rel="stylesheet"  type="text/css" href="css/style.css">
+        <script src="js/quiz.js"></script>
+        <title>quiz</title>
+    </head>
+
+    <body>
+    <div class="header">
+        <div class="navbar">
+        <a href="index.html">Home</a><br>
+        <a href="game.html">Gioca a tris</a><br>
+        <a href="history.html">Storia del gioco</a><br>
+        <a href="quiz.html" class="active">Quiz interattivo</a><br>
+        </div>
+        <h1>Quiz interattivo</h1>
+        <h2>class="active"</h2>
+        <img src="img/quiz.jpg" alt="Banner Tris" class="banner">
+    </div>
+
+    <main>
+          <div class="quiz-container">
+            <div id="start-screen">
+                <h3>Quiz interattivo</h3>
+                <p>
+                    Vediamo quante cose sai sull' industria del gaming, eSport, Gaming Disorder, loot box,
+                    gioco d'azzardo e normativa italiana.
+                </p>
+                <button onclick="startQuiz()">Inizia il quiz</button>
+            </div>
+            <div id="question-screen">
+                <p id="question-number"></p>
+                <h3 id="question-text"></h3>
+                <div id="answers"></div>
+                <p id="feedback"></p>
+                <button id="next-button" onclick="nextQuestion()" disabled>Prossima domanda</button>
+            </div>
+            <div id="result-screen">
+                <h3>Risultato finale</h3>
+                <p id="result-text"></p>
+                <button onclick="restartQuiz()">Ricomincia il quiz</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer">
+        <p>Realizzato da Chiara Basile - <a href="mailto:chiara.basile@salesiani.novara.it">chiara.basile@salesiani.novara.it</a></p>
+    </div>
+    </body>
+</html>
